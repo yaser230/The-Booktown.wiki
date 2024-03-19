@@ -15,4 +15,30 @@ Functional requirements have given rise to challenging design constraints that a
 limitations on developing the applications using mobile devices. If we use high standard mobile
 devices (above USD 200) we may be able to overcome these limitations, but the only
 disadvantage is the high cost of the mobile device.
+
+## 2. Functionality
+#### The application has two parts:
+1. Application must be contains online book store.
+2. The mobile application allow users to shopping and bye its selected books.
+
+## 2.1 Functional Requirement:
+The healthcare worker (ex.VHN or PHI) has to carry the mobile phone with health
+application installed, to the villages at the time of health visit. They have to fill the health
+survey form and send the data to the RTBP server through SMS/GPRS.
+
+#### The Application has following functions:
+1. Registration.
+2. Register locations.
+3. Allow users to sell and bye the books.
+4. Delivery service. 
+5. Dividing books into categories.
+
+#### 2.1.1 Real Need:
+1. Create profile
+   * Allow user to create his own profile with his specific information.
+   * Store user data i safe ang give it a privacy.
+
+
+
+
  
