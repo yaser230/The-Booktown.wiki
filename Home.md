@@ -1,39 +1,80 @@
 # Software Requirement Specifications
- ## 1. Overview
-Title: Utilizing Mobile Phones for Rural Health Data Collection: Transitioning to Web-Based Platform
 
-In today's era, mobile phones have become ubiquitous, primarily utilized for voice communications. However, they are also evolving into essential tools for data collection within Information and Communication Technology (ICT) systems. The Rural Health Data Collection Project (RHDCP) aims to leverage mobile phones for gathering rural health data, which is then uploaded to a centralized server.
+## 1. Introduction
+### 1.1 Purpose
+The purpose of this document is to provide a comprehensive overview of the requirements for the development of an Online Bookstore.
 
-The ICT system employed for data collection through mobile handheld devices utilizes General Packet Radio Service (GPRS) and Short Messaging Services (SMS). Accessing the mobile application for data collection is facilitated through GPRS and SMS. The application is meticulously designed with an intuitive and user-friendly graphical interface. It incorporates redundancy schemes, such as seamlessly switching to SMS in the absence of GPRS, offline data storage capability in case of network issues, and alerts users in case of inadequate memory, offering alternative actions.
+### 1.2 Scope
+The Online Bookstore system will allow users to browse, search, purchase, and manage books online. It will include features such as user authentication, browsing categories, searching books, adding books to a cart, and completing purchases.
 
-Functional requirements have led to challenging design constraints, primarily stemming from limitations inherent in developing applications for mobile devices. While employing high-standard mobile devices (priced above USD 200) could potentially mitigate these limitations, the major drawback is the increased cost associated with such devices.
+### 1.3 Definitions, Acronyms, and Abbreviations
+- **SRS**: Software Requirements Specification
+- **UI**: User Interface
+- **API**: Application Programming Interface
 
-To overcome these challenges and transition towards a more accessible and cost-effective solution, the RHDCP is considering migrating its data collection platform to a web-based system. This transition would enable users to access the data collection application through web browsers on their mobile devices or computers, eliminating the need for specialized, high-cost mobile devices.
+## 2. Overall Description
+### 2.1 Product Perspective
+The Online Bookstore will be a standalone web application interacting with a database to manage books, users, orders, and other relevant data.
 
-By transitioning to a web-based platform, the RHDCP aims to maintain the efficiency and effectiveness of data collection while simultaneously reducing costs and increasing accessibility. This shift would empower users in rural areas to participate in data collection efforts using their existing mobile devices or readily available computers, thereby enhancing the project's reach and impact.
+### 2.2 Product Features
+- User Registration and Authentication
+- Browse Books by Category
+- Search Books by Title, Author, or Category
+- Add Books to Cart
+- Manage Cart
+- Checkout Process
+- View Order History
+- Admin Panel for Managing Books and Orders
 
-## 2. Functionality
-#### The application has two parts:
-1. Web application must be contains online book store.
-2. The web application allow users to shopping and bye its selected books.
+### 2.3 User Classes and Characteristics
+- **Guest**: Users who visit the site without logging in.
+- **Registered User**: Users who have created an account on the site.
+- **Admin**: Users with administrative privileges to manage books, users, and orders.
 
-## 2.1 Functional Requirement:
+### 2.4 Operating Environment
+The Online Bookstore will be a web-based application compatible with modern web browsers such as Google Chrome, Mozilla Firefox, and Safari.
 
-Healthcare workers are required to bring along their mobile phones equipped with the health application during their visits to villages for health assessments. They are tasked with completing the health survey forms using the web-based platform accessible through their mobile devices. Upon completing the survey, the data is securely transmitted to the RTBP server via the web interface, ensuring seamless integration and real-time data collection. This transition to a web-based system streamlines the process, allowing healthcare workers to efficiently gather and submit health data while in the field, ultimately contributing to the improvement of rural healthcare services.
+## 3. System Features
+### 3.1 User Registration and Authentication
+- Users can create an account by providing necessary information.
+- Users can log in with their credentials.
+- Passwords will be securely stored using hashing algorithms.
 
-#### The Web application has following functions:
-1. Registration.
-2. Register locations.
-3. Allow users to sell and bye the books.
-4. Delivery service. 
-5. Dividing books into categories.
+### 3.2 Browsing and Searching
+- Users can browse books by category.
+- Users can search for books by title, author, or category.
 
-#### 2.1.1 Real Need:
-1. Create profile
-   * Allow user to create his own profile with his specific information.
-   * Store user data i safe ang give it a privacy.
+### 3.3 Shopping Cart
+- Users can add books to their shopping cart.
+- Users can view and manage items in their shopping cart.
 
-## 2.2 Use case diagram:
+### 3.4 Checkout Process
+- Users can proceed to checkout from their shopping cart.
+- Users can provide shipping and payment information.
+- Users can review and confirm their order before finalizing the purchase.
+
+### 3.5 Order Management
+- Users can view their order history.
+- Admins can view and manage all orders.
+
+### 3.6 Admin Panel
+- Admins can add, edit, and delete books.
+- Admins can view and manage user accounts.
+- Admins can view and manage orders.
+
+## 4. Non-Functional Requirements
+### 4.1 Performance
+- The system should handle concurrent user requests efficiently.
+- The response time for actions should be minimal.
+
+### 4.2 Security
+- User passwords should be securely hashed and stored.
+- User sessions should be properly managed to prevent unauthorized access.
+
+### 4.3 Usability
+- The user interface should be intuitive and easy to navigate.
+- Error messages should be clear and helpful.
+
 
 ![Untitled Diagram](https://github.com/yaser230/The-Booktown/assets/163129156/1e85d201-b993-404f-a786-5e54c6352f9f)
 
