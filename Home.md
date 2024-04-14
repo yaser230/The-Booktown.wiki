@@ -7,7 +7,7 @@ The purpose of this document is to provide a comprehensive overview of the requi
 ### 1.2 Scope
 The Online Bookstore system will allow users to browse, search, purchase, and manage books online. It will include features such as user authentication, browsing categories, searching books, adding books to a cart, and completing purchases.
 
-### 1.3 Definitions, Acronyms, and Abbreviations
+### 1.3 Definitions
 - **SRS**: Software Requirements Specification
 - **UI**: User Interface
 - **API**: Application Programming Interface
