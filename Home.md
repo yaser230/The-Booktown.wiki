@@ -33,7 +33,7 @@ Healthcare workers are required to bring along their mobile phones equipped with
    * Allow user to create his own profile with his specific information.
    * Store user data i safe ang give it a privacy.
 
-
+## 2.2 Use case diagram:
 
 ![Untitled Diagram](https://github.com/yaser230/The-Booktown/assets/163129156/1e85d201-b993-404f-a786-5e54c6352f9f)
 
