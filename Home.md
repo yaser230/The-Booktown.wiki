@@ -18,11 +18,10 @@ By transitioning to a web-based platform, the RHDCP aims to maintain the efficie
 2. The web application allow users to shopping and bye its selected books.
 
 ## 2.1 Functional Requirement:
-The healthcare worker (ex.VHN or PHI) has to carry the mobile phone with health
-application installed, to the villages at the time of health visit. They have to fill the health
-survey form and send the data to the RTBP server through SMS/GPRS.
 
-#### The Application has following functions:
+Healthcare workers are required to bring along their mobile phones equipped with the health application during their visits to villages for health assessments. They are tasked with completing the health survey forms using the web-based platform accessible through their mobile devices. Upon completing the survey, the data is securely transmitted to the RTBP server via the web interface, ensuring seamless integration and real-time data collection. This transition to a web-based system streamlines the process, allowing healthcare workers to efficiently gather and submit health data while in the field, ultimately contributing to the improvement of rural healthcare services.
+
+#### The Web application has following functions:
 1. Registration.
 2. Register locations.
 3. Allow users to sell and bye the books.
