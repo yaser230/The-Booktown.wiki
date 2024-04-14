@@ -1,25 +1,21 @@
 # Software Requirement Specifications
  ## 1. Overview
-These days most of the people own mobile phones and use it predominantly for voice
-communications but the mobile phone is also emerging as a ubiquitous tool for data collection in
-ICT (Information and Communication Technology) system. The goal of the RTBP is to collect
-the rural health data through mobile phones and to be uploaded in to a centralized server. The
-ICT system collecting the data through mobile handhelds uses General Packet Radio Service
-(GPRS) and Short Messaging Services (SMS). Using GPRS and SMS one can access the mobile
-application for data collection. The application is designed in a way with a easy to use and user
-friendly graphic user interface with redundant schemes such as using SMS in the absence of
-GPRS, a method to store the data offline if there are network issues, warn the user in the event of
-inadequate memory. 
-By alerting the user and providing alternate actions.
-Functional requirements have given rise to challenging design constraints that are a result of
-limitations on developing the applications using mobile devices. If we use high standard mobile
-devices (above USD 200) we may be able to overcome these limitations, but the only
-disadvantage is the high cost of the mobile device.
+Title: Utilizing Mobile Phones for Rural Health Data Collection: Transitioning to Web-Based Platform
+
+In today's era, mobile phones have become ubiquitous, primarily utilized for voice communications. However, they are also evolving into essential tools for data collection within Information and Communication Technology (ICT) systems. The Rural Health Data Collection Project (RHDCP) aims to leverage mobile phones for gathering rural health data, which is then uploaded to a centralized server.
+
+The ICT system employed for data collection through mobile handheld devices utilizes General Packet Radio Service (GPRS) and Short Messaging Services (SMS). Accessing the mobile application for data collection is facilitated through GPRS and SMS. The application is meticulously designed with an intuitive and user-friendly graphical interface. It incorporates redundancy schemes, such as seamlessly switching to SMS in the absence of GPRS, offline data storage capability in case of network issues, and alerts users in case of inadequate memory, offering alternative actions.
+
+Functional requirements have led to challenging design constraints, primarily stemming from limitations inherent in developing applications for mobile devices. While employing high-standard mobile devices (priced above USD 200) could potentially mitigate these limitations, the major drawback is the increased cost associated with such devices.
+
+To overcome these challenges and transition towards a more accessible and cost-effective solution, the RHDCP is considering migrating its data collection platform to a web-based system. This transition would enable users to access the data collection application through web browsers on their mobile devices or computers, eliminating the need for specialized, high-cost mobile devices.
+
+By transitioning to a web-based platform, the RHDCP aims to maintain the efficiency and effectiveness of data collection while simultaneously reducing costs and increasing accessibility. This shift would empower users in rural areas to participate in data collection efforts using their existing mobile devices or readily available computers, thereby enhancing the project's reach and impact.
 
 ## 2. Functionality
 #### The application has two parts:
-1. Application must be contains online book store.
-2. The mobile application allow users to shopping and bye its selected books.
+1. Web application must be contains online book store.
+2. The web application allow users to shopping and bye its selected books.
 
 ## 2.1 Functional Requirement:
 The healthcare worker (ex.VHN or PHI) has to carry the mobile phone with health
