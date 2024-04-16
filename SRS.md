@@ -1,20 +1,6 @@
 # Software Requirement Specifications
 
-## 1. Introduction
-### 1.1 Purpose
-The purpose of this document is to provide a comprehensive overview of the requirements for the development of an Online Bookstore.
-
-### 1.2 Scope
-The Online Bookstore system will allow users to browse, search, purchase, and manage books online. It will include features such as user authentication, browsing categories, searching books, adding books to a cart, and completing purchases.
-
-### 1.3 Definitions
-- **SRS**: Software Requirements Specification
-- **UI**: User Interface
-- **API**: Application Programming Interface
-
-## 2. Overall Description
-### 2.1 Product Perspective
-The Online Bookstore will be a standalone web application interacting with a database to manage books, users, orders, and other relevant data.
+The Online Bookstore is a web-based platform designed to facilitate the purchase and management of books. Users can browse a wide selection of books, search for specific titles or authors, add books to their shopping cart, and complete purchases securely. The system includes features such as user authentication, browsing categories, and managing orders. With a sleek user interface and robust backend database integration, the Online Bookstore provides a seamless and enjoyable shopping experience for book enthusiasts.
 
 ### 2.2 Product Features
 - User Registration and Authentication
