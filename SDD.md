@@ -59,9 +59,7 @@ Various UI components, such as buttons, forms, and navigation bars, are utilized
 
 ### 6.1 External Libraries
 The project utilizes external libraries/frameworks for:
-- **Frontend:** React.js for building dynamic user interfaces.
-- **Backend:** Express.js for handling HTTP requests and routing.
-- **Database:** MongoDB for storing and retrieving data.
+- **Wordpress:** for building dynamic user interfaces.
 
 ### 6.2 Services
 External services or APIs integrated into the system include:
