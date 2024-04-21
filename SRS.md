@@ -1,24 +1,24 @@
 # Software Requirement Specifications
 
 ## Table of Contents
-1. Introduction
-2. Stakeholders
-3. Product Overview
-    - Product Features
-    - User Classes and Characteristics
-    - Operating Environment
-4. System Features
-    - User Registration and Authentication
-    - Browsing and Searching
-    - Shopping Cart
-    - Checkout Process
-    - Order Management
-    - Admin Panel
-5. Non-Functional Requirements
-    - Performance
-    - Security
-    - Usability
-6. Revision History
+1. [Introduction](#introduction)
+2. [Stakeholders](#stakeholders)
+3. [Product Overview](#product-overview)
+    - [Product Features](#product-features)
+    - [User Classes and Characteristics](#user-classes-and-characteristics)
+    - [Operating Environment](#operating-environment)
+4. [System Features](#system-features)
+    - [User Registration and Authentication](#user-registration-and-authentication)
+    - [Browsing and Searching](#browsing-and-searching)
+    - [Shopping Cart](#shopping-cart)
+    - [Checkout Process](#checkout-process)
+    - [Order Management](#order-management)
+    - [Admin Panel](#admin-panel)
+5. [Non-Functional Requirements](#non-functional-requirements)
+    - [Performance](#performance)
+    - [Security](#security)
+    - [Usability](#usability)
+6. [Revision History](#revision-history)
 
 ## Introduction <a name="introduction"></a>
 
