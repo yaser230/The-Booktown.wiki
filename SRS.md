@@ -109,4 +109,24 @@ The Online Bookstore is a web-based application compatible with modern web brows
 
 ![Untitled Diagram](https://github.com/yaser230/The-Booktown/assets/163129156/1e85d201-b993-404f-a786-5e54c6352f9f)
 
+
+| Entity | Interaction with the System |
+|--------|-----------------------------|
+| Users | Access the Online Bookstore to browse, search, register, log in, purchase, and download books. |
+| Administrators | Manage the Online Bookstore, including user accounts, book inventory, and sales data. |
+| Payment Gateway | Handles payment transactions for book purchases. |
+| Book Database | Source of the book information which is used for browsing and searching by the users. |
+| Shipping Service | Manages the delivery of physical books to the users after purchase. |
+
+
+| Actor | Use Case | Description |
+|-------|----------|-------------|
+| User | Browse Books | Users can look through the book catalog without logging in. |
+| User | Buy Book | Registered users can purchase a book. Requires login. |
+| User | Download Book | Users can download a digital copy of the book after purchase. This is an extension of the 'Buy Book' use case. |
+| User | Login / Register | Users must create an account or log in to access personal features. |
+| User | View History | Registered users can view their past activities and purchases. This is an extension of the 'Login / Register' use case. |
+| Admin | Upload New Book | Admins can add new book listings to the bookstore's catalog. |
+| Admin | View Sales History | Admins can review the history of book sales to analyze performance. |
+| Admin | Add New Publisher | Admins have the ability to add new book publishers to the system. |
  
