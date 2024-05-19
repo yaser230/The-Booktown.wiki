@@ -25,8 +25,7 @@
 
 - Title: Online Bookstore System Requirements Specification
 - Subtitle: Comprehensive Documentation for Online Bookstore Project
-- Authors: [Your Name or Team Name]
-- Date: [Date]
+- Authors: Yaser Melhem , Anas Alshahrori
 
 ## Introduction <a name="introduction"></a>
 
