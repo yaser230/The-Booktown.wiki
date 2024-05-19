@@ -1,7 +1,6 @@
 # Software Requirement Specifications
 
 ## Table of Contents
-1. [Cover Page](#cover)
 1. [Introduction](#introduction)
 2. [Stakeholders](#stakeholders)
 3. [Product Overview](#product-overview)
@@ -20,12 +19,6 @@
     - [Security](#security)
     - [Usability](#usability)
 6. [Revision History](#revision-history)
-
-## Cover Page <a name="cover"></a>
-
-- Title: Online Bookstore System Requirements Specification
-- Subtitle: Comprehensive Documentation for Online Bookstore Project
-- Authors: Yaser Melhem , Anas Alshahrori
 
 ## Introduction <a name="introduction"></a>
 
