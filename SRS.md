@@ -6,18 +6,13 @@
 3. [Functional Requirement](#functional-requirement)
     - [Product Features](#product-features)
     - [User Classes and Characteristics](#user-classes-and-characteristics)
-4. [System Features](#system-features)
-    - [User Registration and Authentication](#user-registration-and-authentication)
-    - [Browsing and Searching](#browsing-and-searching)
-    - [Shopping Cart](#shopping-cart)
-    - [Checkout Process](#checkout-process)
-    - [Order Management](#order-management)
-    - [Admin Panel](#admin-panel)
-5. [Non-Functional Requirements](#non-functional-requirements)
+4. [Quality Attributes](#quality-attributes)
+5. [System Constraints](#system-features)
+6. [Non-Functional Requirements](#non-functional-requirements)
     - [Performance](#performance)
     - [Security](#security)
     - [Usability](#usability)
-6. [Revision History](#revision-history)
+7. [Revision History](#revision-history)
 
 ## Introduction <a name="introduction"></a>
 
@@ -42,7 +37,6 @@ The Online Bookstore is a modern web-based platform aimed at simplifying the pro
 | Book Database | Source of the book information which is used for browsing and searching by the users. |
 | Shipping Service | Manages the delivery of physical books to the users after purchase. |
 
-
 | Actor | Use Case | Description |
 |-------|----------|-------------|
 | User | Browse Books | Users can look through the book catalog without logging in. |
@@ -56,8 +50,6 @@ The Online Bookstore is a modern web-based platform aimed at simplifying the pro
 
 ## Functional Requirement <a name="functional-requirement"></a>
 
-### Product Features <a name="product-features"></a>
-
 - **User Registration and Authentication:** Users can create accounts and securely log in using hashed passwords.
 - **Browse Books by Category:** Users can easily explore books categorized by genres and topics.
 - **Search Books by Title, Author, or Category:** Comprehensive search functionality enables users to find specific books swiftly.
@@ -66,6 +58,25 @@ The Online Bookstore is a modern web-based platform aimed at simplifying the pro
 - **Checkout Process:** Seamless checkout experience with provision for shipping and payment information.
 - **View Order History:** Users can access their order history for reference and tracking.
 - **Admin Panel:** Administrative privileges allow managing books, users, and orders efficiently.
+
+## Quality Attributes <a name="quality-attributes"></a>
+### Usability <a name="usability"></a>
+
+- **Intuitive User Interface:** The system interface is designed to be user-friendly, allowing users to navigate through the website easily.
+- **Clear Feedback:** Users receive clear feedback on their actions, such as successful logins, adding items to the cart, and completing purchases.
+- **Accessible Design:** The platform adheres to accessibility standards, ensuring that users with disabilities can effectively use the system.
+
+### Reliability 
+
+- **System Availability:** The system ensures high availability, minimizing downtime and ensuring users can access the platform whenever needed.
+- **Data Integrity:** Robust mechanisms are in place to maintain the integrity of user data, preventing data loss or corruption.
+- **Error Handling:** The system effectively handles errors, providing informative error messages to users and logging errors for administrative review.
+
+### Scalability 
+
+- **Scalable Architecture:** The system architecture is designed to be scalable, allowing it to accommodate an increasing number of users and transactions without compromising performance.
+- **Load Balancing:** Load balancing mechanisms are implemented to distribute incoming traffic evenly across multiple servers, ensuring optimal
+
 
 ### User Classes and Characteristics <a name="user-classes-and-characteristics"></a>
 
