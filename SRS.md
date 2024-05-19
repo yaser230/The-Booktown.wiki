@@ -7,7 +7,7 @@
     - [Product Features](#product-features)
     - [User Classes and Characteristics](#user-classes-and-characteristics)
 4. [Quality Attributes](#quality-attributes)
-5. [System Constraints](#system-features)
+5. [System Constraints](#system-constrains)
 6. [Non-Functional Requirements](#non-functional-requirements)
     - [Performance](#performance)
     - [Security](#security)
@@ -77,6 +77,15 @@ The Online Bookstore is a modern web-based platform aimed at simplifying the pro
 - **Scalable Architecture:** The system architecture is designed to be scalable, allowing it to accommodate an increasing number of users and transactions without compromising performance.
 - **Load Balancing:** Load balancing mechanisms are implemented to distribute incoming traffic evenly across multiple servers, ensuring optimal
 
+## System Constrains <a name="system-constrains"></a>
+
+- **Technology Stack:** The system is built using specific technologies and frameworks, which may include but are not limited to:
+  - Frontend: HTML, CSS, JavaScript, React.js
+  - Backend: Node.js, Express.js, MongoDB
+  - Database: MongoDB or other specified database management systems
+  - Hosting: AWS, Azure, or other specified cloud platforms
+- **Browser Compatibility:** The system is compatible with modern web browsers such as Google Chrome, Mozilla Firefox, Safari, and Microsoft Edge, with graceful degradation for older browser versions.
+- **Third-party Services:**
 
 ### User Classes and Characteristics <a name="user-classes-and-characteristics"></a>
 
